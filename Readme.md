@@ -11,7 +11,7 @@ This project is about analyzing the **CORD-19 research dataset** and building an
 
 ## Objectives
 
-In this assignment I:
+In this assignment :
 
 * Loaded and explored the dataset.
 * Cleaned and prepared the data.
@@ -24,8 +24,8 @@ In this assignment I:
 To run the project, first clone the repo:
 
 ```bash
-git clone https://github.com/your-username/Frameworks_Assignment.git
-cd Frameworks_Assignment
+git clone https://github.com/Cynthia-tech48/python-project.git
+cd python-project
 ```
 
 Then install the dependencies:
